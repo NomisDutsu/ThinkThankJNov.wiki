@@ -1,0 +1,5 @@
+-Biogaz : Gaz produit par la fermentation des déchets organiques, produisant de l'énergie biomasse
+-Biomasse : L'Énergie Biomasse est l'energie que l'on obtient par la combustion ou la méthanisation des déchêts organiques
+-Phyto-Épuration : La phyto-épuration désigne l'ensemble des techniques d'assainissement de l'eau par l'utilisation de végétaux ou de micro-organismes
+-Méthanisation : Processus de dégradation des déchêts organique en absence d'oxygène
+-Volant d'Inertie : Un volant d'inertie est un système rotatif permettant la restitution d'énergie cinétique utilisé pour le stockage d'energie
